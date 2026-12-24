@@ -13,7 +13,7 @@ Java · Spring Boot · TypeScript · React
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=1200&color=39D98A&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+PUC+Minas;Full+Stack+Software+Development;Java+%7C+Spring+Boot+%7C+React+%7C+TypeScript" alt="Professional introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=1200&color=39D98A&center=true&vCenter=true&width=650&lines=Software+Engineering;Full+Stack+Software+Development;Java+%7C+Spring+Boot+%7C+React+%7C+TypeScript" alt="Professional introduction" />
 
 </div>
 
