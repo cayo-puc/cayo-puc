@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="190" viewBox="0 0 460 190" role="img" aria-labelledby="title description">
+  <title id="title">GitHub Statistics</title>
+  <desc id="description">Statistics are generated automatically after the profile workflow runs for the first time.</desc>
+  <rect width="460" height="190" rx="8" fill="#0D1117"/>
+  <text x="24" y="38" fill="#39D98A" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">GitHub Statistics</text>
+  <line x1="24" y1="54" x2="436" y2="54" stroke="#21262D"/>
+  <text x="24" y="94" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">Statistics will appear after the first workflow run.</text>
+  <text x="24" y="122" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="13">GitHub Actions → Update profile statistics → Run workflow</text>
+</svg>
