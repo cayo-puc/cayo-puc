@@ -168,7 +168,7 @@ Pontifícia Universidade Católica de Minas Gerais — PUC Minas
 
 ---
 
-## Certifications & Additional Education
+## Certifications
 
 | Course / Certification | Institution |
 |---|---|
