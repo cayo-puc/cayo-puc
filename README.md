@@ -184,9 +184,9 @@ Pontifícia Universidade Católica de Minas Gerais — PUC Minas
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=cayo-puc&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D98A&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true" />
+<img height="190" src="profile/stats.svg" alt="GitHub statistics for cayo-puc" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cayo-puc&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D98A&text_color=C9D1D9" />
+<img height="190" src="profile/languages.svg" alt="Most used languages across public repositories" />
 
 </div>
 
