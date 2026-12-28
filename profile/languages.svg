@@ -1,9 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="190" viewBox="0 0 460 190" role="img" aria-labelledby="title description">
-  <title id="title">Most Used Languages</title>
-  <desc id="description">Language data is generated automatically after the profile workflow runs for the first time.</desc>
-  <rect width="460" height="190" rx="8" fill="#0D1117"/>
-  <text x="24" y="38" fill="#39D98A" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">Most Used Languages</text>
-  <line x1="24" y1="54" x2="436" y2="54" stroke="#21262D"/>
-  <text x="24" y="94" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">Language data will appear after the first workflow run.</text>
-  <text x="24" y="122" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="13">GitHub Actions → Update profile statistics → Run workflow</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="360" viewBox="0 0 460 360" role="img">
+<rect width="460" height="360" rx="8" fill="#0D1117"/>
+<text x="24" y="38" fill="#39D98A" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">Most Used Languages</text>
+<line x1="24" y1="54" x2="436" y2="54" stroke="#21262D"/>
+<text x="24" y="88" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">TypeScript</text>
+<text x="436" y="88" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">29.3%</text>
+<text x="24" y="122" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">Python</text>
+<text x="436" y="122" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">24.5%</text>
+<text x="24" y="156" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">JavaScript</text>
+<text x="436" y="156" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">21.7%</text>
+<text x="24" y="190" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">CSS</text>
+<text x="436" y="190" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">10.4%</text>
+<text x="24" y="224" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">Java</text>
+<text x="436" y="224" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">6.3%</text>
+<text x="24" y="258" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">HTML</text>
+<text x="436" y="258" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">4.0%</text>
+<text x="24" y="292" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">Vue</text>
+<text x="436" y="292" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">2.2%</text>
+<text x="24" y="326" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="14">Jupyter Notebook</text>
+<text x="436" y="326" text-anchor="end" fill="#A78BFA" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">1.2%</text>
 </svg>
